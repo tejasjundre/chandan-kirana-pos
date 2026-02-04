@@ -1,0 +1,20 @@
+{
+  "name": "chandan-kirana-pos",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "frontend:build": "cd frontend && npm run build",
+    "frontend:start": "cd frontend && npm start",
+    "backend:start": "cd backend && node index.js",
+    "electron:start": "electron .",
+    "electron:dev": "set ELECTRON_DEV=1 && electron .",
+    "start": "npm run frontend:build && npm run electron:start"
+  },
+  "dependencies": {
+    "axios": "^1.13.4"
+  },
+  "devDependencies": {
+    "electron": "^32.2.7"
+  }
+}
